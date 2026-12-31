@@ -1,9 +1,2 @@
-User-Agent: *
+User-agent: *
 Allow: /
-Disallow: /admin
-Disallow: /admin/
-Disallow: /api
-Disallow: /api/
-
-Host: https://prostouyutno.ru
-Sitemap: https://prostouyutno.ru/sitemap.xml
